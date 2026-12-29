@@ -1,0 +1,6 @@
+
+Sample Input:
+
+Enter marks in Subject 1: 95
+Enter marks in Subject 2: 85
+Enter marks in Subject 3: 90
