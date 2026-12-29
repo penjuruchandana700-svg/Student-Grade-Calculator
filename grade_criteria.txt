@@ -1,0 +1,15 @@
+
+STUDENT GRADE CALCULATOR
+------------------------
+
+Grade Criteria:
+
+90% and above  : Grade A
+75% and above  : Grade B
+60% and above  : Grade C
+40% and above  : Grade D
+Below 40%      : Fail
+
+Maximum Marks: 300
+Number of Subjects: 3
+Maximum Marks Per Subject: 100
