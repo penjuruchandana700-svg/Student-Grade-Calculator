@@ -1,0 +1,6 @@
+
+Sample Output:
+
+Total Marks: 270
+Percentage: 90.0%
+Grade: A
